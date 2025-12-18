@@ -12,3 +12,8 @@ scenarios on industrial protocols.
 
 ## Status
 Project initialization and OT architecture definition.
+
+## Architecture Philosophy
+The lab architecture prioritizes realism over complexity.
+It intentionally includes common OT weaknesses to allow
+meaningful security demonstrations and learning scenarios.
