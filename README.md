@@ -17,3 +17,7 @@ Project initialization and OT architecture definition.
 The lab architecture prioritizes realism over complexity.
 It intentionally includes common OT weaknesses to allow
 meaningful security demonstrations and learning scenarios.
+
+## Attack Scenario
+The lab includes a realistic Modbus TCP attack scenario
+demonstrating unauthorized register manipulation in an OT environment.
