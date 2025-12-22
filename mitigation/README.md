@@ -1,6 +1,13 @@
-# Mitigation Phase
+# OT Mitigation & Hardening Strategy
 
-This directory will document mitigation and hardening
-strategies applicable to OT environments.
+This module describes mitigation measures to reduce the risk
+of Modbus-based attacks in an OT environment.
 
-Content will be added incrementally.
+The focus is on:
+- Network segmentation
+- Access control
+- Monitoring and alerting
+- OT-compatible security practices
+
+All recommendations follow a defense-in-depth approach
+aligned with IEC 62443 principles.
